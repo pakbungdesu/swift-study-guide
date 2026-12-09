@@ -79,6 +79,26 @@
             "target": "Unit3StringAndCharacters",
             "configuration": "release",
             "preLaunchTask": "swift: Build Release Unit3StringAndCharacters (Unit3StringAndCharacters)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-study-guide}/Unit4CollectionTypes",
+            "name": "Debug Unit4CollectionTypes (Unit4CollectionTypes)",
+            "target": "Unit4CollectionTypes",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Unit4CollectionTypes (Unit4CollectionTypes)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-study-guide}/Unit4CollectionTypes",
+            "name": "Release Unit4CollectionTypes (Unit4CollectionTypes)",
+            "target": "Unit4CollectionTypes",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Unit4CollectionTypes (Unit4CollectionTypes)"
         }
     ]
 }
